@@ -1,6 +1,6 @@
 <div align="center">
   <img src="public/247care-logo.png" width="120" alt="247care Logo"/>
-  <h1>247care - Digital Healthcare Platform</h1>
+  <h1>247care - Digital Healthcare Platform [No New Nabha]</h1>
   <p>A comprehensive, modern full-stack telemedicine and healthcare management platform.</p>
 </div>
 
